@@ -17,7 +17,7 @@ public class Calculator {
     public static void main(String[] args) {
         Calculator calculator = new Calculator();
         Scanner scanner = new Scanner(System.in);
-        System.out.print("Введите выражение: ");
+        System.out.print("Kalkul22222 - Введите числовое выражение: ");
         String input = scanner.nextLine();
 
         try {
